@@ -15,6 +15,7 @@ repo-wide guidance.
   The agenda (in `README.md`) puts content first (what to retire, what to introduce) and
   course structure second, and presents the enrollments premise in the room. This is the
   department's tenth curriculum retreat.
+- Location: LSC, McCormick Lounge (secured; confirmed by the user).
 - Theme: an existential question about what the CS programs should become
   as AI reshapes the discipline and the professions students are prepared
   for, with a focus on classroom fundamentals (caring for students, soft

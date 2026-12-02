@@ -2,7 +2,7 @@
 
   Wednesday, December 9, 2026</br>
   9 AM - 3 PM</br>
-  Location: LSC, tbd</br>
+  Location: LSC, McCormick Lounge</br>
 
 >  *Separate, colocated work session on AI proposals for the Provost's initiative (proposal personnel only), 3-4 PM*</br>
 
@@ -52,11 +52,12 @@ content earns a place. Course structure follows from those choices.
 
 | Time | Block | Mode |
 |---|---|---|
-| 9:00 – 9:20 | **Welcome, purpose, ground rules** — walk through the rules above; agree to them or amend them | Frame |
-| 9:20 – 9:50 | **Shared starting point** — a short, evidence-labeled premise presented to the group (enrollment and labor-market signals, drawn from the enrollments work) and a digest of attendee reflections | Inform |
-| 9:50 – 10:00 | Break | |
-| 10:00 – 11:15 | **Session 1: What we let go** — content audit, starting with the foundational sequence (141, 163, 170, 264, 271, 272, 363), then downstream effects. For each course: what is retired, compressed, or moved? What must students still do without AI, and why? | Decide (recommend) |
-| 11:15 – 12:30 | **Session 2: What we bring in** — new content to introduce (e.g., reading/evaluating/verifying code, specification and testing, security, system architecture, judgment about tool output, soft skills). Where does each live, and what does it displace? | Decide (recommend) |
+| 9:00 – 9:15 | **Welcome, purpose, ground rules** — walk through the rules above; agree to them or amend them | Frame |
+| 9:15 – 10:00 | **Opening statements** — each participant in the room at the time offers a few words (1–3 minutes) to frame the meeting. Those who join later may send a reflection if they wish. This may be one of the most critical meetings we have as a department, and a test of how we will fare in the storms ahead: from enrollment decline to tectonic shifts in what we are asked to teach and how we prepare students | Reflect |
+| 10:00 – 10:20 | **Shared starting point** — a short, evidence-labeled premise presented to the group (enrollment and labor-market signals, drawn from the enrollments work) and a digest of attendee reflections | Inform |
+| 10:20 – 10:30 | Break | |
+| 10:30 – 11:30 | **Session 1: What we let go** — content audit, starting with the foundational sequence (141, 163, 170, 264, 271, 272, 363), then downstream effects. For each course: what is retired, compressed, or moved? What must students still do without AI, and why? | Decide (recommend) |
+| 11:30 – 12:30 | **Session 2: What we bring in** — new content to introduce (e.g., reading/evaluating/verifying code, specification and testing, security, system architecture, judgment about tool output, soft skills). Where does each live, and what does it displace? | Decide (recommend) |
 | 12:30 – 1:15 | **Working lunch: reflections** — eat while discussing attendee reflections (the five reflection areas), including anything the morning sessions raised | Explore |
 | 1:15 – 2:15 | **Session 3: A structure that carries it** — only now test the "kernel, then layers" strawperson (lean foundation, 272 vs. proposed 280, CS/SE merger, breadth areas, 300/400 streamlining) against the content decisions from Sessions 1 and 2 | Explore |
 | 2:15 – 2:45 | **Session 4: Commitments** — what we recommend, who owns follow-up, what support is needed (time, training, tools), what goes to the broader department | Decide |
@@ -72,14 +73,13 @@ proposed home (course or layer), what it replaces, and what faculty support it n
 
 **Pre-work (from the announcement):** every attendee is asked to prepare a reflection
 (see the five reflection areas in the announcement). This is the most important
-preparation for the day: the 9:20 digest and Sessions 1 and 2 are built from
+preparation for the day: the 10:00 digest and Sessions 1 and 2 are built from
 everyone's classroom experience. Reflections are due Monday, December 7; extra agenda
 items and readings are due Wednesday, December 2.
 
-
 ## Readings
 
-* Anthropic, PBC. (2026, October 26). [Registration statement (Form S-1)](https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm?utm_source=chatgpt.com). U.S. Securities and Exchange Commission.
+* Anthropic, PBC. (2026, October 26). [Registration statement (Form S-1)](https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm). U.S. Securities and Exchange Commission.
 
   Anthropic’s [S-1 filing (October 26, 2026)](https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm) signals a fundamental transformation of knowledge work, with profound implications for higher education. Claude is evolving from an assistant into an autonomous collaborator capable of conducting research, developing software, analyzing information, and executing complex workflows. Anthropic also describes using Claude to accelerate the development of subsequent AI models, suggesting a potentially self-reinforcing cycle of technological improvement.
 
@@ -99,7 +99,7 @@ items and readings are due Wednesday, December 2.
 
   Lovett argues that widespread AI adoption threatens the collective regeneration of professional expertise. As organizations automate entry-level cognitive work, they eliminate opportunities through which novices develop the deep knowledge necessary to evaluate AI outputs. This creates a “tragedy of the cognitive commons”: individually rational efficiency gains collectively undermine the expertise upon which AI systems depend. Particularly relevant to computer science education, the paper challenges institutions to preserve pathways toward independent mastery rather than merely teaching students to operate AI tools. *(Offered by Leo Irakliotis)*
 
-* Marcus, Jon. “[With Students Scarce, College Admissions Offices Get Friendlier, Less Intimidating](Marcus, Jon. “With Students Scarce, College Admissions Offices Get Friendlier, Less Intimidating.” NPR, 2 Nov. 2026).” NPR, 2 Nov. 2026.
+* Marcus, Jon. (2026, November 2). With students scarce, college admissions offices get friendlier, less intimidating. NPR.
 
   The article explains how declining college enrollment is prompting universities to make admissions more welcoming and accessible. Colleges are waiving application fees, offering financial incentives, and involving faculty in recruitment. Marcus highlights how demographic changes and increased competition for students are shifting the admissions process in favor of applicants.
 

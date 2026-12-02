@@ -18,6 +18,8 @@ That stake is why we need to take on an existential question: what our programs 
 
 We're hardly alone in this search. Countless CS departments face the same uncertainty about the future of their programs as we do, and they too are trying to secure a safe place for them in the future ahead.
 
+Because of what is at stake, we'll start the day differently. After a brief welcome, from 9:15 to 10:00 each participant in the room at the time will be invited to offer a few words, about one to three minutes, to frame the meeting. This may be one of the most critical meetings we have as a department, and a test of how we will fare in the storms ahead: from enrollment decline to tectonic shifts in what we are supposed to teach and how we prepare students. Please come with a few thoughts on what you hope this day will accomplish, and what you most want the group to keep in mind as we work. Opening statements are only for those in the room at that time; if you join later, there's no need to catch up on them. Send me a reflection instead, if you wish.
+
 The success of this retreat is really up to all of us. Whether it's a reflection, a topic for the agenda, or a reading to add to the list, your contribution is what will make the conversation worth having.
 
 In the absence of silver bullets, we'll go back to the fundamentals: how can we make a difference in the classroom by caring for our students, imparting valuable soft and like skills, and a foundational understanding of the discipline.
