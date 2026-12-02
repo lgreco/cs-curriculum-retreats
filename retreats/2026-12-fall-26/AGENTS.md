@@ -31,6 +31,9 @@ repo-wide guidance.
   in `draft_announcement_general.md`.
 - Proposed deadlines: reflections by Monday, December 7; additional agenda
   items or reading material by Wednesday, December 2.
+- `reflections/` holds the reflections attendees send in, one file per
+  colleague. They are candid; per the README ground rules, attribute nothing
+  outside the retreat without the speaker's permission.
 - `README.md` holds the retreat agenda and lists optional readings relevant
   to this theme.
 - `draft_announcement_general.md` is the general announcement for this
