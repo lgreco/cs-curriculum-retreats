@@ -26,6 +26,8 @@ In the absence of silver bullets, we'll go back to the fundamentals: how can we 
 
 That return to fundamentals is also why our retreats have traditionally centered on the foundational sequence (COMP 141, 163, 170, 264, 271, 272, and 363). We'll begin there again, and this time we'll also ask how changes in that sequence affect the rest of the curriculum.
 
+# Reflect & Discern
+
 The single most important thing you can do to prepare is to write a short reflection, using some or all of the following five reflection areas. This retreat is about deciding what we retire and what we introduce, and those decisions can only be as good as the classroom experience we bring to them. Every perspective matters, including from those who can only join for part of the day. Please make the time for it. Candid, half-formed thoughts are exactly what will make the conversation productive.
 
 1. **Teaching practice**
