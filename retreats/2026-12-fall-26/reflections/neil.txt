@@ -1,0 +1,13 @@
+
+
+
+First, a bit of background: my 3xx-level courses take a "brass tacks" approach to get students to learn by taking on a semester-long guided project where they actually build something (hobby OS, hobby CPU, etc). AI threatens that approach by making it possible to finish the semester-long project in 15 minutes by prompting Claude Code a few times. Historically, I have not done any in-class exams on the thinking that programming practice is the best way to learn skills and theory. I'm now reconsidering that.
+
+
+My approach to managing AI in the classroom is about 9 months old, so now woefully out of date, but my general philosophy has been to look the other way and let students use AI for mundane tasks that relate to the larger project.
+The thinking behind that is that they are still learning the big ideas of the course. 
+
+
+Regarding the curriculum as a whole: I think we should start putting less emphasis on hardcore programming skills (271, 272, 313) and more on the knowledge of how things work. Claude Code is good enough at writing code that most engineers won't be doing that much programming. But at least for now, it still needs to be guided to what problems are important to solve and how to architect solutions. Upper-level courses like databases, OS, architecture, AI, compilers & languages, robotics, HCI, etc. will give students the more valuable skills to work with the tools, at least in their current forms. This is a similar situation to what happened when autorouting VLSI tools came out in the early 90s and peopple stopped manually laying out CPUs transistor-by-transistor. There are still a few people sitting around who know how to do that, but for the most part, VLSI engineers work with higher-level tools like Verilog, and the Cadence autorouter.
+
+
