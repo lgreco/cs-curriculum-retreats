@@ -20,4 +20,4 @@ I don't believe we are consistent in our policies for assessments. I've heard  s
 
 Foundational sequence:
 The value of learning to program is becoming more and more akin to learning assembly after compilers were introduced. We should acknowledge the evolving responsibilities of computing professionals, and seek input from industry as to what is actually valued in employees. If learning to code vs. understanding code is a shifting paradigm, we should really drastically modify our intro sequence of (170,271,272). Perhaps consider just one semester of programming, immerse students in all aspects of language immersion and data structures. Subsequent courses should leverage AI agents in development. We should also consider including more statistical analysis in our discrete structures sequence, and perhaps scrap some of the other material (proof writing, automata, etc.).
-
+has context menu
