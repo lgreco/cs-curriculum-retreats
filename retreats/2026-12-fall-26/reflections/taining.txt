@@ -1,0 +1,3 @@
+I am teaching COMP 163 Discrete Structures and COMP 251 Introduction to Database. For both courses, I have closed-book paper exams that account for ~50% of the course grade. Students do not have access to AI tools during the exams. They must genuinely understand the material to earn a good grade.
+
+For COMP 251 Introduction to Database, I added oral components for the lab assignments. Even if students use AI to generate some of the SQL queries, they must understand all the queries and questions to earn points for the oral components. This requires them to go through each question, and prevents them from blindly using AI to generate answers without reviewing or understanding the assignment.
