@@ -105,7 +105,7 @@ items and readings are due Wednesday, December 2.
 
   Lovett argues that widespread AI adoption threatens the collective regeneration of professional expertise. As organizations automate entry-level cognitive work, they eliminate opportunities through which novices develop the deep knowledge necessary to evaluate AI outputs. This creates a “tragedy of the cognitive commons”: individually rational efficiency gains collectively undermine the expertise upon which AI systems depend. Particularly relevant to computer science education, the paper challenges institutions to preserve pathways toward independent mastery rather than merely teaching students to operate AI tools. *(Offered by Leo Irakliotis)*
 
-* Marcus, Jon. (2026, November 2). With students scarce, college admissions offices get friendlier, less intimidating. NPR.
+* Marcus, Jon. (2026, November 2). [With students scarce, college admissions offices get friendlier, less intimidating](https://www.npr.org/2026/11/02/nx-s1-6007855/college-admissions-change-fewer-students). NPR.
 
   The article explains how declining college enrollment is prompting universities to make admissions more welcoming and accessible. Colleges are waiving application fees, offering financial incentives, and involving faculty in recruitment. Marcus highlights how demographic changes and increased competition for students are shifting the admissions process in favor of applicants.
 
