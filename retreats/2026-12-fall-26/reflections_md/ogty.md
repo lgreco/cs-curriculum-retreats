@@ -1,4 +1,5 @@
-Teaching practice
+## Teaching practice
+
 I draw on three courses: COMP 306/406 (Data Mining), Network Science (an interdisciplinary honors course), and COMP 271 (Data Structures I). Students in each vary widely in preparation and in how well they grasp the material, and COMP 271 students seem the least engaged of the three. Getting students to buy into a course and its content is something I worry about, and my success with it has varied.
 
 In COMP 271, the programming assignments tell students to turn on AI autocomplete in VS Code. Otherwise, AI has changed my preparation more than my classroom. I use Claude to update slides from earlier offerings, draft new ones where a concept was missing, and build think-pair-share handouts, often themed around Star Wars, Harry Potter, or The Lord of the Rings. I check everything for correctness and citations before students see it.
@@ -9,14 +10,16 @@ Claude works best on narrow, well-specified tasks, and its main value has been h
 
 My syllabi all say "cite it if you use it." A few students comply, most don't, and I haven't pursued any cases, partly because I can rarely prove use. We should decide whether an unenforced disclosure policy is worth having, or whether to design assessments where disclosure matters less.
 
-Assessment and integrity
+## Assessment and integrity
+
 I do all grading by hand or with Gradescope's autograder. I avoid uploading student work to AI tools, and when I do, I strip names and IDs first.
 
 I have shifted grade weight toward in-class handouts and low-stakes quizzes and away from take-home work, especially programming assignments. A correct take-home submission tells me less than it used to about what a student can do alone.
 
 I tried oral exams once, in COMP 271, on a take-home midterm. A full class period covered six or seven students. At that pace it is hard to run for a full section without more time or TA support, and I'd like to hear from anyone who has made it work.
 
-Content and learning outcomes
+## Content and learning outcomes
+
 In Data Mining, I now emphasize decisions over procedures. A model can run Apriori, but choosing a minimum support for an unfamiliar dataset, or a rule quality measure for a given question, takes judgment about the data. We work through those choices on real OpenAlex data, where students have to defend their answers.
 
 Without AI, students must be able to reason about the concepts: tell when something is broken, such as a centrality ranking that contradicts the graph, and interpret what the numbers mean for the question at hand. How far students get with this varies a lot. Working small examples by hand helps.
@@ -25,7 +28,8 @@ In advanced courses, they should also understand how the pieces of a pipeline fi
 
 I have no good evidence on workplace readiness, only scattered anecdotes. Structured input from employers and alumni would help.
 
-The curriculum as a whole
+## The curriculum as a whole
+
 From downstream, the gaps I see are less about programming than about basic probability and judging whether a table of numbers makes sense. More of that in the foundational sequence, especially in 163 and 363, would let my courses start further along, as would more practice reading, testing, and debugging code someone else wrote.
 
 I also want more computer and AI literacy: working in the shell, managing software packages, and navigating directory structures. We don't want to graduate button pushers.

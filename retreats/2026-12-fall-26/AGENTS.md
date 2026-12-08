@@ -31,9 +31,16 @@ repo-wide guidance.
   in `draft_announcement_general.md`.
 - Proposed deadlines: reflections by Monday, December 7; additional agenda
   items or reading material by Wednesday, December 2.
-- `reflections/` holds the reflections attendees send in, one file per
-  colleague. They are candid; per the README ground rules, attribute nothing
-  outside the retreat without the speaker's permission.
+- `reflections_md/` holds the reflections attendees sent in, converted to
+  Markdown, one file per colleague, under random four-letter names. The
+  originals were removed from the working tree. `lookup.txt` maps names in
+  both directions; it is git-ignored and private, so do not read it out,
+  commit it, or use it to attribute anything. The reflections are candid; per
+  the README ground rules, attribute nothing outside the retreat without the
+  speaker's permission.
+- `reflections_digest.md` is the anonymous digest of the reflections.
+  `reflections_narrative.md` is an anonymous one-paragraph-per-reflection
+  summary.
 - `README.md` holds the retreat agenda and lists optional readings relevant
   to this theme.
 - `draft_announcement_general.md` is the general announcement for this

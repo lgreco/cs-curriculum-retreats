@@ -1,4 +1,4 @@
-# Reflections (Daniel)
+# Reflections
 
 Particularities that skew my answers: I am a tenure-track assistant professor with both teaching and research obligations. I mostly teach 300-level courses (AI, Computer Vision, Machine Learning, Media Forensics, Biometrics), plus COMP 141 and COMP 180 (the latter I taught once). I plan to teach more 100- and 200-level courses, starting with COMP 150 in Spring 2027, and COMP 170 and COMP 27x soon after.
 

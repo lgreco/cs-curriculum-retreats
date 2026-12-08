@@ -79,6 +79,12 @@ items and readings are due Wednesday, December 2.
 
 ## Readings
 
+* Aldrich, J., & Pavetti, S. (2026, December 7). [The cost was the confusion”: Students’ experience of process challenges in the age of AI](https://thelastsoftwareengineer.substack.com/p/the-cost-was-the-confusion-students). The Last Software Engineer? Substack.
+
+  The authors examine how AI-assisted development challenges established software engineering practices, drawing on their observations from the classroom at CMU's MSE. Their central observation is that AI shifts, rather than eliminates, the bottlenecks of software development. As code generation becomes inexpensive, architecture, planning, integration, quality assurance, and shared understanding become increasingly costly. Particularly noteworthy are the emergence of cognitive debt (the erosion of shared understanding of the codebase) and intent debt (the insufficient articulation of design goals, constraints, and rationale). The authors also identify uneven AI adoption, diminished collaboration, review fatigue, and the declining utility of conventional estimation techniques.
+
+  The article offers valuable insights for computing educators reconsidering their curricula in light of AI. It makes a compelling case for treating AI-assisted software engineering as a disciplined, human-centered process and not an exercise in accelerating implementation. An important pedagogical implication is that software engineering education must increasingly emphasize students' ability to understand, evaluate, communicate, and exercise judgment over software they may not have written themselves. *(Offered by Leo Irakliotis).*
+
 * Anthropic, PBC. (2026, October 26). [Registration statement (Form S-1)](https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm). U.S. Securities and Exchange Commission.
 
   Anthropic’s [S-1 filing (October 26, 2026)](https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm) signals a fundamental transformation of knowledge work, with profound implications for higher education. Claude is evolving from an assistant into an autonomous collaborator capable of conducting research, developing software, analyzing information, and executing complex workflows. Anthropic also describes using Claude to accelerate the development of subsequent AI models, suggesting a potentially self-reinforcing cycle of technological improvement.
