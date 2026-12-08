@@ -1,6 +1,6 @@
 # Reflections, one by one
 
-An anonymous walk through the 16 reflections, each in a few lines. The order is mixed
+An anonymous walk through the 17 reflections, each in a few lines. The order is mixed
 and carries no meaning. Names and some identifying details (specific course pairings, new
 hires, departures) are left out, per the README ground rule on attribution. Entries are
 paraphrases. The thematic version is `reflections_digest.md`.
@@ -74,6 +74,15 @@ paraphrases. The thematic version is `reflections_digest.md`.
   course as a hard requirement, and moving to area-based requirements with junior-standing
   prerequisites. They ask for standardized AI access, a faster curriculum cycle, and a
   broader scope anchored in Denning's principles.
+
+- **One reflection** sketches what teaching could look like with a frontier model involved
+  in nearly everything: the model proposes, an automated check confirms, and the instructor
+  decides. Its central claim is that when answers are cheap, value moves from the product to
+  the reasoning and from the text to its verification. It favors predictions locked in
+  advance, per-student inputs, live explanation, and held-out tests over step-by-step
+  recipes, and a declaration policy that never costs marks by itself and is fixed for the
+  term. Students should still read, trace, predict, debug, and judge results without AI. It
+  is written as what could be done and does not address the sequence.
 
 - **One colleague** runs courses with standing AI agents (course log, first-pass grading,
   weekly outline review) and reviews the output themselves. They found take-home code no

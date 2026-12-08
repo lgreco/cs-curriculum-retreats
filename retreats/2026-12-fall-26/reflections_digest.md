@@ -2,14 +2,14 @@
 
 Fall 2026 Curriculum Retreat, for the 10:00 "Shared starting point" block.
 
-This digest draws on 16 reflections, organized by the five reflection areas. Per the
+This digest draws on 17 reflections, organized by the five reflection areas. Per the
 ground rules, nothing here is attributed to a person. Counts are approximate ("several" is
 3 to 5, "many" is 6 or more) and reflect only what colleagues chose to write about. A
 missing mention is not disagreement.
 
 ## The big picture
 
-This section is interpretation: a reading across the 16 reflections, offered for
+This section is interpretation: a reading across the 17 reflections, offered for
 discussion. The sections after it are closer to what people wrote.
 
 ### Common themes
@@ -44,6 +44,11 @@ discussion. The sections after it are closer to what people wrote.
 - **A "specify, verify, explain" thread instead of a new course.** Reading code, writing
   specifications and tests first, and defending design choices could run through the
   sequence from 170 onward. Several colleagues describe it. Nobody describes who owns it.
+- **Run it, don't read it.** One reflection offers a principle for both sides of the desk:
+  when answers are cheap, value moves from the product to the reasoning, and from the text
+  to its verification. A handout or a submission is trusted because something was run, not
+  because it reads well. It pairs this with a division of labor: the model proposes, an
+  automated check confirms, the instructor decides.
 - **Own the infrastructure.** Two separate reflections describe things the department could
   run itself: an AI inference service, and agent-run oral exams that already work. Together
   they suggest a strategy of building capability we control, including standard tool access
@@ -132,6 +137,10 @@ discussion. The sections after it are closer to what people wrote.
 - Office-hours attendance is down for several colleagues. Some suspect AI, and others note
   the decline predates it. One now relies more on required post-class reflections to gauge
   how students are doing.
+- One reflection expects that, with AI drafting material, producing it stops being the
+  constraint, and choosing, checking, and pacing it becomes the work. It would spend the
+  abundance on practice instead of more lecture, and warns that a course built this way is
+  cheaper to produce and more demanding to run well.
 
 **Where practice differs**
 - *Policies range widely.* Examples:
@@ -141,13 +150,24 @@ discussion. The sections after it are closer to what people wrote.
     computer not allowed for now.
   - A limited policy set jointly with students.
   - "Cite it if you use it."
+  - A declaration policy: students state what a tool did, in named categories (understood,
+    drafted with help, wrote). Declaring never costs marks by itself, and work a tool wrote
+    caps only the marks that rest on it. Use is never inferred from style, only checked in a
+    short conversation.
 - *Disclosure is hard to enforce.* Several report that a minority disclose. One found that
   disclosure became voluntary once it carried no penalty, but collecting full prompts
   afterward did not work. One suggests disclosure may need to widen to all software tools,
   since AI will soon be invisible inside the editor and OS.
+- *Consistency within a course.* One reflection argues a policy fails through inconsistency
+  more than wording (copies that disagree, rules that change after work is submitted) and
+  asks for one text fixed for the term. It adds that the course should disclose its own AI
+  use as clearly as it asks students to, and that no policy rescues an assessment a tool can
+  simply complete.
 - *Colleagues differ on using AI themselves.* Some use it extensively, with agents for
   course logs, first-pass grading, and drafting. Some use it a little. One is personally
-  opposed. One cites cost as a barrier.
+  opposed. One cites cost as a barrier. One sketches what teaching could look like with a
+  model involved in nearly everything, on the condition that automated checks re-run every
+  number and command in the material and that the instructor signs off every mark.
 
 ## 2. Assessment and integrity
 
@@ -161,10 +181,28 @@ discussion. The sections after it are closer to what people wrote.
 - Process evidence is useful: GitHub commit history, logs, screenshots with timestamps,
   checkpoints.
 
+**Ideas for assessment design** (from one reflection)
+- Formats it expects to stay reliable: predictions locked before measuring, inputs unique to
+  each student, work that builds on the student's own earlier work, live explanation, and
+  held-out tests.
+- Formats it expects not to: step-by-step recipes ("specified tightly enough to grade
+  mechanically means specified tightly enough to execute mechanically"), vague prose
+  requirements, and tests that are not required to catch anything.
+- An audit question for any rubric row: could a student lose this mark while a tool did the
+  work? If not, redesign the row.
+- Specify the output, not the method, so the task has to be understood and is still easy to
+  grade.
+- Grading in layers: automated checks, then model review against written rules, then a
+  second marker, then the instructor. Grading rules are settled before any submission is
+  read.
+- No single signal is hard to fake. A process record, a locked commitment, and a short
+  conversation together are.
+
 **Open problems**
 - Oral assessment is limited by time. One report: a full class period covered 6 or 7
   students. Colleagues describe needing TAs, more time, or tools. The scaling problem has
-  already been solved in one place (see the Session 4 item on this below).
+  already been solved in one place (see the Session 4 item on this below). One reflection
+  suggests sampling: short conversations for the top marks and a random sample.
 - Hands-on or project courses have no clear exam substitute.
 - Take-home and online testing is applied unevenly. Colleagues note that students notice the
   differences, and one flags a wide gap between local online-only students' in-class results
@@ -180,6 +218,9 @@ discussion. The sections after it are closer to what people wrote.
 - Understand core concepts (for example buffer overflow, Big-O, data-structure trade-offs,
   design principles, concepts behind cryptography, complexity, and logic).
 - Be accountable for their work, meaning explain, justify, and defend it.
+- Predict behavior before running code, debug from what they observe, and write a test that
+  fails for the right reason. The reason given: an answer cannot be checked by someone who
+  could not, in principle, have produced it.
 - A live demonstration was offered as evidence: a prompt for Borůvka's algorithm returned
   plausible code for the wrong algorithm, and only students who had written it themselves
   noticed.
@@ -193,6 +234,8 @@ discussion. The sections after it are closer to what people wrote.
 - *Turning prototypes into safe, reliable, documented products.*
 - *Provenance and reproducibility*, and a "mini-capstone" in every course so students can say
   "I built this."
+- *Measurement and rules of evidence* (for example, a difference counts only if it is larger
+  than the spread), along with review and disclosure of tool use.
 - *Shell, tooling, and AI literacy*, so we do not graduate "button pushers."
 - A question raised without a settled answer: which skills may be treated as obsolete, as
   arithmetic skills are now? The same colleague noted that some basic understanding is still
@@ -202,6 +245,8 @@ discussion. The sections after it are closer to what people wrote.
 - Evidence is mostly anecdotal: student testimony, internships going well, a few
   employer/lab relationships. Several ask for structured input from employers and alumni.
 - One report is candid that students skim AI output under deadline and fear hidden gaps.
+- One reflection expects preparation to come largely by example, from students working
+  inside a process of reviewed changes, automated checks, and disclosed tool use.
 
 ## 4. The curriculum as a whole
 
@@ -267,6 +312,9 @@ goal: students who can judge what the tool produces.
 - **More work in the room, less at home** (including a day on campus per course with no
   homework). Assessment by conversation and demonstration.
 - **Workshop-style, hands-on classes**, which need more faculty and TA time.
+- **Courses run as a checked collaboration** between a model, automated checks, and the
+  instructor, giving one instructor a breadth of material, practice, and individual feedback
+  that would otherwise be out of reach.
 - **AI-native education**, where AI literacy is foundational and everything else is seen
   through it. A gateway AI course for all majors was also proposed.
 - A **hopeful message to students**: the job will keep evolving, as it always has, and the
@@ -316,7 +364,8 @@ worth naming at the start of the day. It bears on how Sessions 1 and 2 are frame
 - Whether to choose a first track to invest in.
 
 **Session 4 (commitments)**
-- A shared baseline for disclosure, assessment, and tools.
+- A shared baseline for disclosure, assessment, and tools. Does it also cover how courses
+  disclose their own AI use?
 - A path to equitable access.
 - A plan for oral and in-class assessment that scales (TAs, tools).
 - **Oral assessment at scale: we may be shopping for something we already have.** Agent-run
@@ -332,6 +381,9 @@ worth naming at the start of the day. It bears on how Sessions 1 and 2 are frame
 
 - Two reflections are brief, and some respondents wrote about only part of the prompts.
   One of the PDFs ends after the third section.
+- One reflection is written as a sketch of what could be done, not a report of what was
+  tried. It covers teaching, assessment, and content, and does not address the foundational
+  sequence.
 - Statements about courses (for example 272 or 363) are individual views. None is a
   department position.
 - The digest has not been reviewed by the colleagues who wrote the reflections.
