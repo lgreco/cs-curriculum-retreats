@@ -8,7 +8,7 @@ Hello everyone.
 
 ---
 
-Please **save the date** for the Fall 2026 Curriculum Retreat. We'll meet, on campus (this is an on-site only meeting), on **Wednesday, December 9** from 9 AM to 3 PM to discuss instructional operations and strategy. All teaching members of the department are welcome at every session. 
+Please **save the date** for the Fall 2026 Curriculum Retreat. We'll meet, on campus (this is an on-site only meeting), on **Wednesday, December 9** from 9 AM to 3 PM to discuss instructional operations and strategy. All teaching members of the department are welcome at every session.
 
 This tenth retreat comes at a pivotal moment, and I want to be direct about why.
 
