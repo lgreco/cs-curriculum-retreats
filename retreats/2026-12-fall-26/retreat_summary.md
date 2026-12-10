@@ -2,13 +2,13 @@
 
 Wednesday, December 9, 2026 · LSC, McCormick Lounge
 
-> **Colleagues:** this summary is my best reconstruction of a long and rich day. If you
+> This summary is my best reconstruction of a long and rich day. If you
 > think I missed something, misrepresented a point, or want to suggest edits, I will be
 > happy to accept them, either directly by email or as pull requests on the
 > [cs-curriculum-retreats](https://github.com/lgreco/cs-curriculum-retreats) repository.
 > — Leo
 
-## How to read this summary
+## Overview
 
 - It is organized by theme rather than by the order of the day. It draws on my notes from
   the room, the [agenda and readings](README.md), the
@@ -291,9 +291,6 @@ three bounds could stress-test the tier assignments.
 
 ## Addendum: a late written reflection
 
-A colleague who could not share these thoughts in the room sent a written reflection
-afterward, from an industry practitioner's perspective. It is summarized here without
-attribution.
 
 - **Premise.** Industry moves faster than curriculum cycles. The unit of work has moved
   from the story to the epic, and with agentic loops each person becomes their own
