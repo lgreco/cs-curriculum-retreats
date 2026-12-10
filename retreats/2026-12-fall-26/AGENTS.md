@@ -41,6 +41,9 @@ repo-wide guidance.
 - `reflections_digest.md` is the anonymous digest of the reflections.
   `reflections_narrative.md` is an anonymous one-paragraph-per-reflection
   summary.
+- `retreat_summary.md` is the post-retreat summary with action items, built from
+  Leo's dictated notes and supplementary material. Statements are unattributed;
+  names appear only for proposal authors, an adopted call to action, and owners.
 - `README.md` holds the retreat agenda and lists optional readings relevant
   to this theme.
 - `draft_announcement_general.md` is the general announcement for this
